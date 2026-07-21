@@ -1,0 +1,25 @@
+{
+  "name": "syncopate",
+  "version": "0.0.1",
+  "description": "music library with tagging and sync",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucien-bao/syncopate.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lucien-bao/syncopate/issues"
+  },
+  "homepage": "https://github.com/lucien-bao/syncopate#readme",
+  "license": "GPL-3.0-only",
+  "private": true
+}

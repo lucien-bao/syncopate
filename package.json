@@ -8,7 +8,7 @@
     "test": "test"
   },
   "scripts": {
-    "start": "electron .",
+    "dev": "webpack --mode development --config ./webpack.config.js && electron .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -24,6 +24,18 @@
   "license": "GPL-3.0-only",
   "private": true,
   "devDependencies": {
-    "electron": "^43.1.1"
+    "babel-loader": "^10.1.1",
+    "electron": "^43.1.1",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.7",
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1"
+  },
+  "dependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "@babel/preset-react": "^8.0.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
   }
 }

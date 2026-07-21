@@ -15,7 +15,7 @@ function createWindow() {
         window.focus();
     });
 
-    window.loadFile("index.html");
+    window.loadFile("dist/index.html");
 }
 
 app.whenReady().then(() => {

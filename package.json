@@ -2,12 +2,13 @@
   "name": "syncopate",
   "version": "0.0.1",
   "description": "music library with tagging and sync",
-  "main": "index.js",
+  "main": "app/electron/main.js",
   "directories": {
     "doc": "docs",
     "test": "test"
   },
   "scripts": {
+    "start": "electron .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
